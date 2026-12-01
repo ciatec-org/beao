@@ -51,7 +51,6 @@
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:creator "Eduardo Dati Dias" ;
     dcterms:creator "Jean Orlando" ;
-    dcterms:creator "Carlos Bandeira de Mello Monteiro" ;
     beao:normVersion "NBR9050:2020" ;
     prov:wasDerivedFrom <https://www.abnt.org.br/normalizacao/lista-de-publicacoes/abnt?ID=1311> ;
     owl:imports <https://w3id.org/beao> .

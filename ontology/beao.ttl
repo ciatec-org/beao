@@ -55,7 +55,6 @@
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:creator "Eduardo Dati Dias" ;
     dcterms:creator "Jean Orlando" ;
-    dcterms:creator "Carlos Bandeira de Mello Monteiro" ;
     rdfs:comment "National modules import this ontology and add concrete PhysicalElements, SpaceTypes, AccessibilityRequirements, Conditions, and SHACL shapes derived from their respective normative standards."@en ;
     rdfs:seeAlso <http://hl7.org/fhir/sid/icf> ;
     rdfs:seeAlso <https://hl7.org/fhir/6.0.0-snapshot1/references.html> ;
