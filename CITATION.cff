@@ -31,11 +31,6 @@ authors:
     given-names: Jean
     affiliation: WEMOGA
 
-  - family-names: Bandeira de Mello Monteiro
-    given-names: Carlos
-    orcid: https://orcid.org/0000-0002-2661-775X
-    affiliation: "CIATec USP Centre for Inclusion and Accessibility through Technology, University of São Paulo"
-
 preferred-citation:
   type: software
   title: "BEAO — Built Environment Accessibility Ontology"
@@ -54,8 +49,3 @@ preferred-citation:
     - family-names: Orlando
       given-names: Jean
       affiliation: WEMOGA
-
-    - family-names: Bandeira de Mello Monteiro
-      given-names: Carlos
-      orcid: https://orcid.org/0000-0002-2661-775X
-      affiliation: "CIATec USP Centre for Inclusion and Accessibility through Technology, University of São Paulo"
